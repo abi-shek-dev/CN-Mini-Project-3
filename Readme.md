@@ -35,5 +35,5 @@ The model was trained using a **Multinomial Naive Bayes** algorithm and evaluate
 
 **1. Clone the repository**
 ```bash
-git clone [https://github.com/abi-shek-dev/Email-Spam-Classifier.git](https://github.com/YourUsername/Email-Spam-Classifier.git)
+git clone [https://github.com/abi-shek-dev/CN-Mini-Project-3.git](https://github.com/abi-shek-dev/CN-Mini-Project-3.git)
 cd Email-Spam-Classifier
